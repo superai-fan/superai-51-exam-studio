@@ -1,0 +1,31 @@
+{
+  "id": "superai-51",
+  "slug": "superai-exam-studio",
+  "name_en": "SuperAI Exam Studio",
+  "name_zh": "SuperAI 智卷通",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "study",
+    "exam",
+    "test-paper",
+    "ocr",
+    "education",
+    "组卷",
+    "题库",
+    "试卷整理",
+    "刷题"
+  ],
+  "summary_en": "Intelligent exam paper extraction, mistake-book curation, and printable mock test assembly for teachers and learners.",
+  "summary_zh": "智能试卷识别去手写、错题归集与一键组卷打印工作台，覆盖日常教学与高效刷题复盘。",
+  "homepage": "https://superai.fan/plugins/superai-exam-studio",
+  "zero_trust_verified": true,
+  "repository": "https://github.com/superai-fan/superai-51-exam-studio"
+}
